@@ -1,0 +1,32 @@
+name: Task
+description: A unit of planned work (feature, chore, docs)
+labels: []
+body:
+  - type: textarea
+    id: goal
+    attributes:
+      label: Goal
+      description: What outcome does this deliver, and why?
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance criteria
+      description: Checkboxes. The PR that closes this issue must satisfy all of them.
+      value: |
+        - [ ] 
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Notes / references
+      description: Specs, ADRs, links, constraints
+  - type: dropdown
+    id: priority
+    attributes:
+      label: Priority
+      options: [p0 — blocks launch/audit, p1, p2]
+    validations:
+      required: true
