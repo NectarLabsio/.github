@@ -1,0 +1,31 @@
+name: Bug
+description: Something is broken (NOT for security vulnerabilities)
+labels: ["type:bug"]
+body:
+  - type: markdown
+    attributes:
+      value: "Security issue? Stop and use a private security advisory instead."
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened vs. what you expected
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Steps to reproduce
+      value: |
+        1.
+    validations:
+      required: true
+  - type: input
+    id: env
+    attributes:
+      label: Network / version / commit
+      placeholder: testnet · nectar-app@abc1234 · contract C…
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs, tx hashes, screenshots
+      render: text

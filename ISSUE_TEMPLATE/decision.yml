@@ -1,0 +1,26 @@
+name: Decision
+description: A choice that needs recording (becomes an ADR in nectar-ops)
+labels: ["type:decision"]
+body:
+  - type: textarea
+    id: context
+    attributes:
+      label: Context
+      description: What forces this decision now?
+    validations:
+      required: true
+  - type: textarea
+    id: options
+    attributes:
+      label: Options considered
+    validations:
+      required: true
+  - type: textarea
+    id: decision
+    attributes:
+      label: Decision and evidence
+      description: The choice, with verified sources (commit/line, tx, docs URL).
+  - type: textarea
+    id: consequences
+    attributes:
+      label: Consequences
